@@ -10,10 +10,11 @@ option swift_prefix = "FP";
 
 import "google/protobuf/empty.proto";
 import "google/protobuf/timestamp.proto";
-import "protos/id.proto";
-import "protos/image.proto";
-import "protos/pagination.proto";
-import "protos/user.proto";
+
+import "id.proto";
+import "image.proto";
+import "pagination.proto";
+import "user.proto";
 
 
 message ChapterLocation {

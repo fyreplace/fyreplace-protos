@@ -10,9 +10,10 @@ option swift_prefix = "FP";
 
 import "google/protobuf/timestamp.proto";
 import "google/protobuf/empty.proto";
-import "protos/id.proto";
-import "protos/image.proto";
-import "protos/pagination.proto";
+
+import "id.proto";
+import "image.proto";
+import "pagination.proto";
 
 message Profile {
     bytes id = 1;

@@ -9,10 +9,11 @@ option objc_class_prefix = "FP";
 option swift_prefix = "FP";
 
 import "google/protobuf/empty.proto";
-import "protos/comment.proto";
-import "protos/pagination.proto";
-import "protos/post.proto";
-import "protos/user.proto";
+
+import "comment.proto";
+import "pagination.proto";
+import "post.proto";
+import "user.proto";
 
 message Notification {
     uint32 count = 1;
